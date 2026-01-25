@@ -13,10 +13,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <a href="#" aria-label="Homepage">
-          <span class="name">Sayali467</span>
-          <span class="role">Software Engineer</span>
-        </a>
+        <a href="#home" aria-label="Homepage" class="logo">SD</a>
       </div>
 
       <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
@@ -25,10 +22,13 @@
 
       <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">Professional Summary</a></li>
+          <li><a href="#aboutme">About Me</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -39,84 +39,242 @@
     <section class="hero" id="home" aria-label="Introduction">
       <div class="container hero-inner">
         <div class="hero-text">
-          <h1>Hello — I'm Sayali</h1>
-          <p class="lead">I build user-focused web applications that solve real problems. I specialise in frontend engineering, UX-aware interfaces, and performance.</p>
+          <h1>Sayali P Dalke</h1>
+          <p class="hero-title">Product Lead | Onsite International Exposure (Canada) | Pursuing PMP Certification</p>
+          <p class="hero-credentials">B.E. (CSE) | MBA (Ex)</p>
+          <div class="hero-contact">
+            <p><span class="contact-icon">📍</span>Pune, Maharashtra, India</p>
+            <p><span class="contact-icon">📞</span><a href="tel:+917875232584">+91-7875232584</a></p>
+            <p><span class="contact-icon">✉️</span><a href="mailto:dalkesayali467@gmail.com">dalkesayali467@gmail.com</a></p>
+          </div>
           <p>
-            <a class="btn primary" href="#projects">See my work</a>
+            <a class="btn primary" href="#projects">View My Work</a>
             <a class="btn outline" href="#contact">Get in touch</a>
           </p>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <!-- Replace with your photo or illustration -->
-          <div class="avatar-placeholder">Your Photo</div>
+        <div class="hero-about">
+          <h3>About Me</h3>
+          <p class="hero-about-text">
+            Impact-driven Product Lead with 8+ years of experience delivering complex enterprise and SSO/FSSO programs in global environments, seeking a senior product / delivery leadership role where I can drive end-to-end execution, stakeholder alignment, and business–technology transformation.
+          </p>
         </div>
       </div>
     </section>
 
+    <section class="container aboutme" id="aboutme" style="display:none"></section>
+
     <section class="container about" id="about">
-      <h2>About</h2>
-      <p>I am a software engineer with experience building web applications using modern JavaScript frameworks and accessible design. I enjoy turning ideas into products and collaborating across design and engineering.</p>
-      <p>Location: City, Country · Available for remote or on-site work · Open to new opportunities.</p>
+      <h2>Professional Summary</h2>
+      <ul class="about-list">
+        <li>Proven expertise in end-to-end delivery management, cross-functional coordination, stakeholder leadership, and coordinating with Architects, Product Managers, and global stakeholders and consistently ensuring on-time, zero-critical-issue deliveries.</li>
+        <li>One year onsite international (Canada) opportunity for exceptional leadership and delivery excellence. Recognized as Top Talent Performer (FY2022 & FY2025) and "Noteworthy Performer" in Aspiring Architect program.</li>
+        <li>Owned the product roadmap and met 96% of all feature deadlines by proactively mitigating roadblocks and worked in both SDLC/Agile environment with team always receiving excellent CSAT score.</li>
+        <li>Aspiring PMP-certified professional with proven strength in agile delivery, cross-functional coordination, and high-trust client engagement, focused on achieving predictable outcomes, high ESAT/CSAT, and scalable operational excellence.</li>
+        <li>Excellent communication skills with the ability to lead effective meetings, build consensus, and clearly articulate decisions.</li>
+        <li>Experience in managing dependencies, influencing external partners, and representing team services to stakeholders. Interviewing candidates in different technologies for various projects (including 7+ years and above experienced).</li>
+      </ul>
+      <p class="about-location">Location: Pune, India · Available for remote or on-site work · Open to new opportunities.</p>
     </section>
 
-    <section class="container skills" id="skills">
-      <h2>Skills</h2>
-      <ul class="skill-list">
-        <li>HTML & CSS (responsive, accessible)</li>
-        <li>JavaScript (ES6+, TypeScript)</li>
-        <li>React / Vue / Svelte</li>
-        <li>Node.js, REST APIs</li>
-        <li>Testing, CI/CD</li>
-        <li>UX & Performance</li>
-      </ul>
-    </section>
 
     <section class="container projects" id="projects">
       <h2>Projects</h2>
-
-      <div class="project-grid">
-        <article class="project-card">
-          <img src="https://via.placeholder.com/600x360?text=Project+1" alt="Screenshot of Project 1" />
-          <div class="project-body">
-            <h3>Project One</h3>
-            <p>Short description of project one — technologies used, problem solved and role you played.</p>
-            <p class="project-links">
-              <a href="#" target="_blank" rel="noopener">Live</a>
-              <a href="#" target="_blank" rel="noopener">Code</a>
-            </p>
+      
+      <div class="project-slider-container">
+        <div class="project-slider">
+          <div class="project-slide">
+            <div class="project-slide-content">
+              <div class="project-meta">
+                <h3 class="project-name">LTIMindtree Canada - Product FSTI</h3>
+                <p class="project-duration">May 2023 — Present</p>
+                <p class="project-client"><strong>Client:</strong> Wealth Decision, UPM</p>
+                <p class="project-role"><strong>Role:</strong> Specialist – Software Engineering (Product Lead)</p>
+              </div>
+              <div class="project-description">
+                <p><strong>Skills:</strong> Product Ownership, SSO/FSSO Domain expertise, SAML/EntraID, Active Directory, Stakeholder management, Identity API, Integration, Release & Change Management</p>
+                <ul class="project-responsibilities">
+                  <li>Acted as the liaison between product, IT and respective stakeholders.</li>
+                  <li>Defined product vision and roadmap for enterprise FSSO platform aligned with security and business goals.</li>
+                  <li>Working with the Business Stakeholders, Solution Architects, Product Managers for SSO and Federated SSO implementation.</li>
+                  <li>Played a key role in decision-making across architecture, design, and delivery.</li>
+                  <li>Successfully onboarded 6-7 clients (Canadian banks) on FSSO environment.</li>
+                  <li>Acted as single point of contact for requirement clarifications and dependency management.</li>
+                </ul>
+              </div>
+            </div>
           </div>
-        </article>
 
-        <article class="project-card">
-          <img src="https://via.placeholder.com/600x360?text=Project+2" alt="Screenshot of Project 2" />
-          <div class="project-body">
-            <h3>Project Two</h3>
-            <p>Short description of project two — highlight outcomes and impact (metrics if possible).</p>
-            <p class="project-links">
-              <a href="#" target="_blank" rel="noopener">Live</a>
-              <a href="#" target="_blank" rel="noopener">Code</a>
-            </p>
+          <div class="project-slide">
+            <div class="project-slide-content">
+              <div class="project-meta">
+                <h3 class="project-name">INTACT INSURANCE</h3>
+                <p class="project-duration">Oct 2022 — April 2023</p>
+                <p class="project-client"><strong>Client:</strong> Intact Insurance</p>
+                <p class="project-role"><strong>Role:</strong> Product Lead</p>
+              </div>
+              <div class="project-description">
+                <ul class="project-responsibilities">
+                  <li>Architected the whole Angular application in consultation with Principal architects.</li>
+                  <li>Created WBS, reviewed tech specs, and estimations.</li>
+                  <li>Oversaw end-to-end product quality and iteration, owned the planning and scheduling of two-week sprints.</li>
+                  <li>Articulated the product vision to engineering and achieved excellent CSAT score of 9.7.</li>
+                  <li>Led a team of 1 full-time employee and 5 contractors.</li>
+                </ul>
+              </div>
+            </div>
           </div>
-        </article>
 
-        <!-- Add more project-card blocks as needed -->
+          <div class="project-slide">
+            <div class="project-slide-content">
+              <div class="project-meta">
+                <h3 class="project-name">WPI, RSG - Dmitri Angular 2.0</h3>
+                <p class="project-duration">Feb 2019 — Sept 2022</p>
+                <p class="project-client"><strong>Client:</strong> WPI, RSG</p>
+                <p class="project-role"><strong>Role:</strong> Engineering Lead</p>
+              </div>
+              <div class="project-description">
+                <ul class="project-responsibilities">
+                  <li>Executed agile ideation plan, implementing new suggestions and understanding client requirements.</li>
+                  <li>Created and improved 33% of the system through implementation of enhancements.</li>
+                  <li>Worked cross-functionally with executive leadership to understand customer pain points.</li>
+                  <li>Translated pain points into actionable user stories.</li>
+                  <li>Led a team of 6 from scratch with multiple client demos.</li>
+                  <li>Managed development of tasks, generic components, Task Management, and code deployment.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="slider-controls">
+          <button class="slider-button prev" aria-label="Previous project">‹</button>
+          <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+          </div>
+          <button class="slider-button next" aria-label="Next project">›</button>
+        </div>
       </div>
     </section>
 
     <section class="container experience" id="experience">
       <h2>Experience</h2>
+      <p class="experience-intro">8.3 Years of professional experience in software engineering, product leadership, and team management.</p>
 
       <div class="timeline">
         <div class="timeline-item">
-          <h3>Software Engineer — Company Name</h3>
-          <p class="muted">2023 — Present</p>
-          <p>Brief description of role and achievements. Mention tools, frameworks and outcomes.</p>
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Specialist – Software Engineering (Product Lead)</h3>
+            <p class="muted">Nov 2022 — Present (3 Years 2 Months)</p>
+            <p class="company">At LTIMindtree, Pune</p>
+          </div>
         </div>
 
         <div class="timeline-item">
-          <h3>Frontend Developer — Another Company</h3>
-          <p class="muted">2021 — 2023</p>
-          <p>Brief description highlighting responsibilities and results.</p>
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Engineering Team Lead</h3>
+            <p class="muted">July 2021 — Oct 2022 (1 Year 3 Months)</p>
+            <p class="company">At Persistent Systems, Pune</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Software Developer, Senior Software Engineer</h3>
+            <p class="muted">Feb 2018 — June 2021 (3 Years 4 Months)</p>
+            <p class="company">At Persistent Systems, Pune</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container skills-tech" id="skills">
+      <h2>Skills & Technologies</h2>
+      
+      <div class="skills-section">
+        <h3 class="skills-category">Core Skills</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">SDLC</span>
+          <span class="skill-tag">Agile / Scrum Delivery</span>
+          <span class="skill-tag">Project Management</span>
+          <span class="skill-tag">Product Roadmap</span>
+          <span class="skill-tag">User Stories</span>
+          <span class="skill-tag">Sprint Planning</span>
+          <span class="skill-tag">Change Management</span>
+          <span class="skill-tag">Dependency Management</span>
+          <span class="skill-tag">Client-facing Leadership</span>
+        </div>
+      </div>
+
+      <div class="skills-section">
+        <h3 class="skills-category">Tools & Technologies</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">GitHub Copilot</span>
+          <span class="skill-tag">Jira</span>
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">Angular 2-14</span>
+          <span class="skill-tag">Angular Material</span>
+          <span class="skill-tag">Angular SSR</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">TypeScript</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">PowerShell Scripting</span>
+          <span class="skill-tag">Active Directory</span>
+          <span class="skill-tag">EntraID</span>
+          <span class="skill-tag">F5-BigIP</span>
+          <span class="skill-tag">Azure</span>
+          <span class="skill-tag">Jenkins</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">PowerBI</span>
+          <span class="skill-tag">Tableau</span>
+          <span class="skill-tag">R Programming</span>
+          <span class="skill-tag">TensorFlow</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container awards" id="awards">
+      <h2>Awards & Recognition</h2>
+      <div class="awards-grid">
+        <div class="award-item">
+          <h3>Top Talent</h3>
+          <p class="award-detail">FY2022, FY2025 (2 times)</p>
+        </div>
+        <div class="award-item">
+          <h3>Bravo Team Awards</h3>
+          <p class="award-detail">2 times</p>
+        </div>
+        <div class="award-item">
+          <h3>High Five Awards</h3>
+          <p class="award-detail">6 times</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container education" id="education">
+      <h2>Education</h2>
+      <div class="education-items">
+        <div class="education-item">
+          <div class="education-header">
+            <h3>MBA (Executive)</h3>
+            <p class="muted">2022</p>
+          </div>
+          <p class="institution">SIMS - Pune, Symbiosis International</p>
+          <p class="score">CGPA: 8.3</p>
+        </div>
+        <div class="education-item">
+          <div class="education-header">
+            <h3>B.E. (Computer Science Engineering)</h3>
+            <p class="muted">2017</p>
+          </div>
+          <p class="institution">Savitribai Phule Pune University</p>
+          <p class="score">Percentage: 67%</p>
         </div>
       </div>
     </section>
